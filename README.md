@@ -2,7 +2,7 @@
 
 I run dozens of AI agents at once and treat them like a team: I tell them what should exist, usually in one line, and
 it goes back until it's right. When something breaks, I'd rather build what stops it for good than fix it again next
-week.
+week. And I'm very optimistic about where all of this goes.
 
 I study computer science at UT Dallas, in the Computing Scholars Honors Program, and interned at Cognizant in summer
 2026. Looking for a software engineering internship in summer 2027:
@@ -31,7 +31,7 @@ I study computer science at UT Dallas, in the Computing Scholars Honors Program,
 ![Ten channel strips with faders and meters, one for each sample agent](mixing-desk.png)
 
 macOS has no setting for "give this program 30% of the machine", so this makes one, with a fader for each AI coding
-agent on the computer. The engine follows every process an agent starts, pauses and resumes them inside every tenth of
+agent on the computer. The engine follows the processes an agent starts, pauses and resumes them inside every tenth of
 a second, measures each second what each one really got, and corrects for it. The same engine runs on Windows. If it
 dies, a second program sets every paused process free.
 
