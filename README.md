@@ -7,8 +7,7 @@ pipelines around LLMs, plus a native macOS app.
 
 - **Cognizant, Advanced AI practice (intern, Jun-Jul 2026).** Built the retrieval layer of an internal support
   assistant: hybrid BM25 and TF-IDF search plus GraphRAG, behind a semantic cache. Each answer cites the exact
-  source lines it rests on, and a grounding check refuses instead of guessing. Pruning related-article edges
-  (289,433 to 127,486) cut GraphRAG query time from 21.5 s to 3.5 s at 600 documents, with grounding preserved.
+  source lines it rests on, and a grounding check refuses instead of guessing.
 - **ARIA, a Cognizant intern-hackathon team build: an 8-agent pipeline for anti-money-laundering requests.** All 15
   response letters it drafted came out corrupted, because the code stored the raw Python form of the model's
   content blocks instead of plain text. I traced it and fixed it at the source, and extended latency, token and
