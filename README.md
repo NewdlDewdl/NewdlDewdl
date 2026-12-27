@@ -21,7 +21,7 @@ I study computer science at UT Dallas, in the Computing Scholars Honors Program,
 [setup keeps the order of model providers you picked](https://github.com/cognizant-ai-lab/neuro-san-studio/pull/1097), and
 [a log line is no longer filed under the wrong level](https://github.com/cognizant-ai-lab/neuro-san-studio/pull/918) because of a word inside it.
 
-**[UTD Nebula Labs](https://github.com/UTDNebula)**, the student group behind UT Dallas's campus data API: a Go pipeline that
+**[UTD Nebula Labs](https://github.com/UTDNebula)**, the student group behind UT Dallas's campus data API, where I went to learn how a team builds software: my part
 [scrapes](https://github.com/UTDNebula/api-tools/pull/110) 200+ student discounts,
 [loads](https://github.com/UTDNebula/api-tools/pull/128) them every week and
 [serves](https://github.com/UTDNebula/nebula-api/pull/307) them.
