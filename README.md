@@ -5,12 +5,16 @@ it goes back until it's right. When something breaks, I'd rather build what stop
 week. And I'm very optimistic about where all of this goes.
 
 I study computer science at UT Dallas, in the Computing Scholars Honors Program, and interned at Cognizant in summer
-2026. Looking for a software engineering internship in summer 2027:
+2026. Looking for a software engineering internship in summer 2027:<!--until 2027-06-01-->
 [LinkedIn](https://www.linkedin.com/in/agrawalrohin) or rohin.agrawal [at] utdallas [dot] edu
 
 ## Open source
 
-**[OpenClaw](https://github.com/openclaw/openclaw)**, an AI assistant with 397k stars. Four fixes are in:
+**[pupnp](https://github.com/pupnp/pupnp)**, the library VLC and other players use to find media servers at home:
+[a message length written as `+5` or `0x5` is refused now](https://github.com/pupnp/pupnp/pull/744) instead of read as 5,
+since [release 22.5.0](https://github.com/pupnp/pupnp/releases/tag/release-22.5.0).
+
+**[OpenClaw](https://github.com/openclaw/openclaw)**, an AI assistant with <!--live stars openclaw/openclaw-->397k<!--/live--> stars. Four fixes are in:
 
 - [Messages from the work chat app Feishu keep their sender](https://github.com/openclaw/openclaw/pull/26703) when a phone leaves the usual ID out.
 - [Skill lookup](https://github.com/openclaw/openclaw/pull/38713) ignores capitals, spaces and dashes.
@@ -28,12 +32,20 @@ I study computer science at UT Dallas, in the Computing Scholars Honors Program,
 
 ## A CPU mixing desk for AI agents
 
-![Ten channel strips with faders and meters, one for each sample agent](mixing-desk.png)
+<!--true of claude-mixer 2.0.1-->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NewdlDewdl/NewdlDewdl/main/mixing-desk-light.png">
+  <img src="mixing-desk.png" alt="The desk's window. Six made-up AI agents are bars: one first in line, one held to 5 cores, one paused. A red card shows a job nobody owns any more.">
+</picture>
 
-macOS has no setting for "give this program 30% of the machine", so this makes one, with a fader for each AI coding
-agent on the computer. The engine follows the processes an agent starts, pauses and resumes them inside every tenth of
-a second, measures each second what each one really got, and corrects for it. The same engine runs on Windows. If it
-dies, a second program sets every paused process free.
+With a dozen AI agents on one computer, the one you're waiting for gets stuck behind the rest. This puts the agent I
+turned to last first in line, and the others go on behind it. A bar's length is how many cores that agent may use, and I
+can drag it. The red card is a job nobody owns any more, still using most of a core.
+
+With one agent keeping all 16 cores of my laptop busy, the slowest program starts took 0.7 to 1 second without the desk
+and 0.05 to 0.07 with it. It's written in Rust and runs on Windows and macOS, though macOS only lets it hold agents back,
+never push one ahead. A second copy waits beside it: if the first dies, every setting goes back and the desk starts again.
+The desk also draws this picture itself, with made-up agents, so the picture changes when the program does.
 
 ## Smaller things
 
